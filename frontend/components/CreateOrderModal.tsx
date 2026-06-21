@@ -24,11 +24,10 @@ export const CreateOrderModal: React.FC<CreateOrderModalProps> = ({ isOpen, onCl
             customerName,
             phone,
             product,
-            stage: 'Pending Design' // Assessment specification requires initial entry placement logic
+            stage: 'Pending Design'
         });
 
         if (success) {
-            // Clear forms out upon successful processing configurations
             setCustomerName('');
             setPhone('');
             setProduct('');
@@ -46,7 +45,7 @@ export const CreateOrderModal: React.FC<CreateOrderModalProps> = ({ isOpen, onCl
                         <label className="block text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1">Customer Name</label>
                         <input
                             type="text"
-                            maxLength={50} // Restricts name to 50 characters max
+                            maxLength={50}
                             className="w-full p-2.5 border border-gray-200 rounded-lg outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
                             placeholder="e.g. Jane Doe"
                             value={customerName}
@@ -58,7 +57,7 @@ export const CreateOrderModal: React.FC<CreateOrderModalProps> = ({ isOpen, onCl
                         <label className="block text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1">Contact Phone</label>
                         <input
                             type="text"
-                            maxLength={20} // Restricts phone numbers
+                            maxLength={20}
                             className="w-full p-2.5 border border-gray-200 rounded-lg outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
                             placeholder="e.g. 08012345678"
                             value={phone}
@@ -70,7 +69,7 @@ export const CreateOrderModal: React.FC<CreateOrderModalProps> = ({ isOpen, onCl
                         <label className="block text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1">Product Description</label>
                         <input
                             type="text"
-                            maxLength={100} // Restricts product names to 100 characters max
+                            maxLength={100}
                             className="w-full p-2.5 border border-gray-200 rounded-lg outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
                             placeholder="e.g. Matte Canvas Frame"
                             value={product}

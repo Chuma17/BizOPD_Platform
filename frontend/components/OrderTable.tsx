@@ -10,7 +10,7 @@ interface OrderTableProps {
 export const OrderTable: React.FC<OrderTableProps> = ({ orders, onAdvance }) => {
     return (
         <div className="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm">
-            {/* This outer div container guarantees standard horizontal layout scrolling on tiny displays */}
+            
             <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse min-w-[700px]">
                     <thead>

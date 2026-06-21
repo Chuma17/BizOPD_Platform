@@ -7,7 +7,6 @@ export class OrderController {
   try {
     const { customerName, phone, product, stage } = req.body;
 
-    // If express.json() wasn't running first, this block catches it
     if (!customerName || !phone || !product || !stage) {
       return res.status(400).json({ 
         error: `Missing required fields. Received: customerName=${customerName}, phone=${phone}, product=${product}, stage=${stage}` 
@@ -21,7 +20,7 @@ export class OrderController {
     const order = await OrderService.create({ customerName, phone, product, stage });
     return res.status(201).json(order);
   } catch (error) {
-    console.error("CRITICAL BACKEND ERROR:", error); // This spits the real error into your Docker logs!
+    console.error("CRITICAL BACKEND ERROR:", error); 
     return res.status(500).json({ error: "Internal server error execution" });
   }
 }

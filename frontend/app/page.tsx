@@ -25,10 +25,10 @@ export default function Home() {
         </button>
       </div>
       
-      {/* Metrics Section */}
+      
       <DashboardStats stats={stats} />
 
-      {/* Control Actions Row */}
+      
       <div className="mb-6 relative flex items-center">
         <input
           type="text"
@@ -42,15 +42,16 @@ export default function Home() {
         )}
       </div>
 
-      {/* Order Datagrid View */}
+     
       <OrderTable orders={orders} onAdvance={advanceStage} />
 
-      {/* Embedded Creation Form Shell overlay */}
+      
       <CreateOrderModal 
         isOpen={isModalOpen}
         onClose={() => setIsModalOpen(false)}
         onSubmit={createOrder}
       />
+      
     </main>
   );
 }

@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 
-// Make sure these exact export definitions are present!
 export interface Stats {
   totalOrders: number;
   inProduction: number;
@@ -49,7 +48,7 @@ export function useOrders() {
     fetchData();
   }, [search]);
 
-  // NEW: Create Order Method
+
   const createOrder = async (newOrderData: Omit<Order, 'id'>) => {
     try {
       const response = await fetch(`${API_URL}/orders`, {
@@ -64,7 +63,7 @@ export function useOrders() {
         return false;
       }
 
-      await fetchData(); // Refresh dashboard and main grid views
+      await fetchData();
       return true;
     } catch (err) {
       alert("Error handling order creation request pipeline");
@@ -72,7 +71,7 @@ export function useOrders() {
     }
   };
 
-  // ... Keep advanceStage exactly the same as before ...
+
   const advanceStage = async (id: string, currentStage: string) => {
     const stages = ["Pending Design", "Awaiting Approval", "Printing", "Framing", "Packaging", "Ready for Pickup", "Delivered"];
     const nextIdx = stages.indexOf(currentStage) + 1;

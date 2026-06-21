@@ -9,17 +9,17 @@ interface OrderRowProps {
 export const OrderRow: React.FC<OrderRowProps> = ({ order, onAdvance }) => {
   return (
     <tr className="border-b last:border-0 hover:bg-gray-50 transition-colors">
-      {/* Name Column Truncation wrapper */}
+      
       <td className="p-4 font-medium text-gray-900 max-w-[180px] truncate whitespace-nowrap" title={order.customerName}>
         {order.customerName}
       </td>
       
-      {/* Phone Column wrapper */}
+      
       <td className="p-4 text-gray-600 max-w-[140px] truncate whitespace-nowrap" title={order.phone}>
         {order.phone}
       </td>
       
-      {/* Product Column Truncation wrapper */}
+      
       <td className="p-4 text-gray-600 max-w-[220px] truncate whitespace-nowrap" title={order.product}>
         {order.product}
       </td>
